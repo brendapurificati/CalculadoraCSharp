@@ -15,10 +15,15 @@ Uma calculadora de console simples e eficiente desenvolvida em C# para praticar 
 # Como executar
 Certifique-se de ter o .NET SDK instalado.
 Clone este repositório:
+
    git clone https://github.com/brendapurificati/CalculadoraCSharp.git
+   
 Acesse a pasta do projeto:
+
    cd CalculadoraCSharp
+   
 Execute a aplicação:
+
    dotnet run
 
 # Conceitos Aplicados
